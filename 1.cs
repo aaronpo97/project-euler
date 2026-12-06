@@ -12,7 +12,7 @@ using System;
 
 public class Program
 {
-    private const int UpperBound = 10000;
+    private const int UpperBound = 1000;
 
     private static readonly int[] Divisors = [3, 5];
 

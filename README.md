@@ -10,6 +10,8 @@ This repository is a personal learning exercise. I write every solution myself, 
 
 Problems 1 to 50 each have a file. Each file holds the problem statement in a comment and a `Program` class with a `Main` method to write the solution in. Work continues one problem at a time.
 
+Solved on projecteuler.net: 1, 2, 3.
+
 ## Layout
 
 Each problem has its own file, named after the problem number.
