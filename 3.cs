@@ -9,53 +9,81 @@ What is the largest prime factor of the number 600851475143?
 
 public class Program
 {
+    // // OH NO! possible OOM on large n 😭
+    // static IEnumerable<long> SieveOfEratosthenes(long n)
+    // {
+    //     if (n < 2)
+    //         return [];
+
+    //     bool[] isPrime = new bool[n + 1];
+    //     Array.Fill(isPrime, true);
+
+    //     isPrime[0] = false;
+    //     isPrime[1] = false;
+
+    //     for (long i = 2; i <= Math.Sqrt(n); ++i)
+    //     {
+    //         if (isPrime[i])
+    //         {
+    //             for (long j = i * i; j <= n; j += i)
+    //             {
+    //                 isPrime[j] = false;
+    //             }
+    //         }
+    //     }
+
+    //     return Enumerable.Range(2, (int)n - 1).Where(i => isPrime[i]).Select(i => (long)i);
+    // }
+
     /*
-    algorithm Sieve of Eratosthenes is
-        input:  an integer n > 1
-        output: all prime numbers from 2 through n
-
-        let A be an array of Boolean values, indexed by integers 2 to n,
-            initially all set to true
-
-        for i = 2, 3, 4, ..., not exceeding √n do
-            if A[i] is true then
-                for j = i2, i2+i, i2+2i, i2+3i, ..., not exceeding n do
-                    set A[j] := false
-
-        return all i such that A[i] is true
+        1. Handle edge cases: If n ≤ 1, there are no prime factors.
+        2. Divide out 2: While n is even (n mod 2 = 0), record 2 as a prime factor and set n = n / 2.
+        3. Check odd divisors up to √n: Start with divisor d = 3. While d × d ≤ n:
+            • While n mod d = 0, record d as a prime factor and set n = n / d.
+            • Increment d by 2 (d = d + 2).
+        4. Check remaining factor: After the loop ends, if n > 2 (or n > 1), the remaining n is itself a prime factor—record it.
     */
-    // OH NO! possible OOM on large n 😭
-    static IEnumerable<long> SieveOfEratosthenes(long n)
+
+    private static IEnumerable<long> GetPrimeFactors(long n)
     {
-        if (n < 2)
-            return [];
+        if (n <= 1) // edge case: if n <= 1, there are no prime factors
+            yield break;
 
-        bool[] isPrime = new bool[n + 1];
-        Array.Fill(isPrime, true);
-
-        isPrime[0] = false;
-        isPrime[1] = false;
-
-        for (long i = 2; i <= Math.Sqrt(n); ++i)
+        // Step 2: divide out 2 while n is even
+        while (n % 2 == 0)
         {
-            if (isPrime[i])
-            {
-                for (long j = i * i; j <= n; j += i)
-                {
-                    isPrime[j] = false;
-                }
-            }
+            yield return 2;
+            n /= 2;
         }
 
-        return Enumerable.Range(2, (int)n - 1).Where(i => isPrime[i]).Select(i => (long)i);
+        long d = 3;
+
+        while (d * d <= n)
+        {
+            while (n % d == 0)
+            {
+                yield return d;
+                n /= d;
+            }
+            d += 2;
+        }
+
+        if (n > 1)
+        {
+            yield return n; // remaining n is a prime factor
+        }
     }
 
-    public static void Main(string[] args)
+    public static void Main()
     {
-        Console.WriteLine("The prime numbers between 1 and 100 are:");
-        foreach (var prime in SieveOfEratosthenes(100))
-        {
-            Console.WriteLine(prime);
-        }
+        long testNumber = 13195;
+        IList<long> testPrimeFactors = [.. GetPrimeFactors(testNumber)];
+        Console.WriteLine(
+            $"The prime factors of {testNumber} are: {string.Join(", ", testPrimeFactors)}"
+        );
+
+        long number = 600851475143;
+        long largestPrimeFactor = GetPrimeFactors(number).Max();
+        Console.WriteLine($"The largest prime factor of {number} is: {largestPrimeFactor}");
     }
 }
