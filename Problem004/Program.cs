@@ -10,8 +10,8 @@ Find the largest palindrome made from the product of two 3-digit numbers.
 
 public class Program
 {
-    private const long FactorMin = 1;
-    private const long FactorMax = 99999999;
+    private const long FactorMin = 100;
+    private const long FactorMax = 999;
 
     private static bool IsNumericPalindrome(long num)
     {

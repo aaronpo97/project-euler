@@ -1,6 +1,6 @@
 # Project Euler
 
-Project Euler solutions in C#, one file per problem (`1.cs`, `2.cs`, ...).
+Project Euler solutions in C#, one .NET 10 project per problem (`Problem001/Program.cs`, `Problem002/Program.cs`, ...).
 
 ## Rules for Claude
 

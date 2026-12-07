@@ -14,23 +14,30 @@ Solved on projecteuler.net: 1, 2, 3.
 
 ## Layout
 
-Each problem has its own file, named after the problem number.
+Each problem is its own .NET 10 console project in a folder named after the zero-padded problem number. `ProjectEuler.sln` at the root includes every project.
 
-| File | Problem |
+```text
+Problem003/
+├── Problem003.csproj
+├── Program.cs     solution
+└── problem.html   problem statement (minimal HTML from projecteuler.net)
+```
+
+| Folder | Problem |
 | --- | --- |
-| `1.cs` | [Problem 1](https://projecteuler.net/problem=1) |
-| `2.cs` | [Problem 2](https://projecteuler.net/problem=2) |
-| `n.cs` | `https://projecteuler.net/problem=n` |
+| `Problem001/` | [Problem 1](https://projecteuler.net/problem=1) |
+| `Problem002/` | [Problem 2](https://projecteuler.net/problem=2) |
+| `ProblemNNN/` | `https://projecteuler.net/problem=n` |
 
 ## Running a solution
 
-Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download) or later, which runs a single `.cs` file directly.
+Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download) or later.
 
 ```sh
-dotnet run 3.cs
+dotnet run --project Problem003
 ```
 
-Replace `3` with the problem number.
+Replace `003` with the problem number. `dotnet build` at the root builds every project.
 
 ## Spoilers
 
