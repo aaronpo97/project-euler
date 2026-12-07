@@ -14,7 +14,7 @@ Solved on projecteuler.net: 1, 2, 3.
 
 ## Layout
 
-Each problem is its own .NET 10 console project in a folder named after the zero-padded problem number. `ProjectEuler.sln` at the root includes every project.
+Each problem is its own .NET 10 console project in a folder named after the zero-padded problem number. `ProjectEuler.slnx` at the root includes every project.
 
 ```text
 Problem003/
