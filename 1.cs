@@ -12,9 +12,9 @@ using System;
 
 public class Program
 {
-    private const int UpperBound = 1000;
+    private const int UpperBound = 1000000;
 
-    private static readonly int[] Divisors = [3, 5];
+    private static readonly int[] Divisors = [2, 3, 5];
 
     private static bool IsMultipleOf(int value, int divisor)
     {
@@ -36,11 +36,11 @@ public class Program
         {
             foreach (int divisor in Divisors)
             {
-                if (IsMultipleOf(candidate, divisor))
-                {
-                    sum += candidate;
-                    break; // count each candidate once
-                }
+                if (!IsMultipleOf(candidate, divisor))
+                    continue;
+
+                sum += candidate;
+                break; // short circuit if a multiple in the list is found
             }
         }
         Console.WriteLine();
