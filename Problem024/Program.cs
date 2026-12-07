@@ -13,7 +13,5 @@ What is the millionth lexicographic permutation of the digits 0, 1, 2, 3, 4, 5, 
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

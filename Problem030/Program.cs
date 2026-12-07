@@ -18,7 +18,5 @@ Find the sum of all the numbers that can be written as the sum of fifth powers o
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

@@ -20,7 +20,5 @@ Find the sum of all the positive integers which cannot be written as the sum of 
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

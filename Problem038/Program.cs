@@ -20,7 +20,5 @@ integer with (1,2, ..., n) where n > 1?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

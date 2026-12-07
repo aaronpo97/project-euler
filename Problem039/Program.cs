@@ -12,7 +12,5 @@ For which value of p ≤ 1000, is the number of solutions maximised?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

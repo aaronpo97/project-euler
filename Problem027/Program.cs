@@ -26,7 +26,5 @@ number of primes for consecutive values of n, starting with n = 0.
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

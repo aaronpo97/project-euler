@@ -14,7 +14,5 @@ What 12-digit number do you form by concatenating the three terms in this sequen
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

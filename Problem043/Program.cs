@@ -26,7 +26,5 @@ Find the sum of all 0 to 9 pandigital numbers with this property.
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

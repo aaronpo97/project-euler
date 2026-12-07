@@ -33,7 +33,5 @@ diagonally) in the 20 × 20 grid?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

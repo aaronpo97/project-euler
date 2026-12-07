@@ -13,7 +13,5 @@ NOTE: 2, 3, 5, and 7 are not considered to be truncatable primes.
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

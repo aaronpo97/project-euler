@@ -16,7 +16,5 @@ Which prime, below one-million, can be written as the sum of the most consecutiv
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

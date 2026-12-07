@@ -108,7 +108,5 @@ Work out the first ten digits of the sum of the following one-hundred 50-digit n
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

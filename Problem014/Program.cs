@@ -22,7 +22,5 @@ NOTE: Once the chain starts the terms are allowed to go above one million.
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

@@ -11,7 +11,5 @@ Find the sum of all numbers, less than one million, which are palindromic in bas
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

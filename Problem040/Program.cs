@@ -15,7 +15,5 @@ If d_n represents the nth digit of the fractional part, find the value of the fo
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

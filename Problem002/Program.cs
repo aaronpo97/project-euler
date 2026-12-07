@@ -39,9 +39,8 @@ public class Program
         {
             if (fib % 2 == 0)
             {
-               sum += fib;
+                sum += fib;
             }
-
         }
 
         Console.WriteLine($"Sum of even Fibonacci numbers below {x} is {sum}");

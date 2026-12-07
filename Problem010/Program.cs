@@ -9,7 +9,5 @@ Find the sum of all the primes below two million.
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

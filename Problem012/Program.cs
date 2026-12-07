@@ -24,7 +24,5 @@ What is the value of the first triangle number to have over five hundred divisor
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

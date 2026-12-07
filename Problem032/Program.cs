@@ -16,7 +16,5 @@ HINT: Some products can be obtained in more than one way so be sure to only incl
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

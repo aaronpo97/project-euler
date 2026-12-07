@@ -15,7 +15,5 @@ Find the pair of pentagonal numbers, P_j and P_k, for which their sum and differ
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

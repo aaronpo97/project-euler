@@ -10,7 +10,5 @@ How many such routes are there through a 20 × 20 grid?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

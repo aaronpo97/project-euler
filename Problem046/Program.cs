@@ -19,7 +19,5 @@ What is the smallest odd composite that cannot be written as the sum of a prime 
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

@@ -12,7 +12,5 @@ How many circular primes are there below one million?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

@@ -14,7 +14,5 @@ How many different ways can £2 be made using any number of coins?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

@@ -26,7 +26,5 @@ How many Sundays fell on the first of the month during the twentieth century (1 
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

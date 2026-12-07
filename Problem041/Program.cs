@@ -10,7 +10,5 @@ What is the largest n-digit pandigital prime that exists?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

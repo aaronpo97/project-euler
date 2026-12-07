@@ -18,7 +18,5 @@ What is the sum of the numbers on the diagonals in a 1001 by 1001 spiral formed 
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

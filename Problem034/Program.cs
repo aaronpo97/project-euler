@@ -11,7 +11,5 @@ Note: As 1! = 1 and 2! = 2 are not sums they are not included.
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }

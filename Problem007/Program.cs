@@ -9,7 +9,5 @@ What is the 10001st prime number?
 
 public class Program
 {
-    public static void Main(string[] args)
-    {
-    }
+    public static void Main(string[] args) { }
 }
